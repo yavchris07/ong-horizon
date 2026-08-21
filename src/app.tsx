@@ -1,10 +1,11 @@
-import HomePage from "./home-page"
+import HomePage from "./home-page";
+import './index.css'
 const App = () => {
   return (
     <div>
-       return <HomePage />;
+      return <HomePage />;
     </div>
-  )
-}
+  );
+};
 
-export default App
+export default App;
