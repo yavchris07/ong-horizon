@@ -335,6 +335,7 @@ const HomePage = () => {
       <footer className="bg-[#0c2922] py-7 text-white/50">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-3 px-5 text-sm sm:flex-row lg:px-8">
           <p>© {new Date().getFullYear()} ONG Horizon. Tous droits réservés.</p>
+          <p> Développé avec ❤️ par Alt Space.</p>
           <p>Production • VBG • Engagement communautaire</p>
         </div>
       </footer>
